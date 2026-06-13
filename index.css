@@ -1,0 +1,139 @@
+@import url("https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;700&display=swap");
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Ubuntu", sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #01022d, #000000);
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+.header {
+  width: 100%;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  transition: 0.3s;
+}
+
+.header.scrolled {
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(6px);
+  padding: 12px 60px;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #00c3ff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  color: #fff;
+  font-size: 15px;
+  letter-spacing: 1px;
+  border-bottom: 2px solid transparent;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #00c3ff;
+  border-bottom: 2px solid #00c3ff;
+}
+
+/* HERO SECTION */
+.hero {
+  height: 100vh;
+  background-image:
+    linear-gradient(to right, #01022de5, #00000088), url("AVATAR.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding-left: 80px;
+}
+
+.hero-content {
+  max-width: 550px;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+.title {
+  font-size: 90px;
+  letter-spacing: 5px;
+  margin-bottom: 20px;
+}
+
+.desc {
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.btn {
+  padding: 12px 25px;
+  font-size: 20px;
+  background: #00c3ff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #000;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero {
+    padding-left: 30px;
+  }
+
+  .title {
+    font-size: 60px;
+  }
+
+  .desc {
+    font-size: 14px;
+  }
+
+  .nav-links {
+    gap: 20px;
+  }
+}
